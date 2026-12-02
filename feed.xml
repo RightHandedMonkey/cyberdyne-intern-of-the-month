@@ -654,5 +654,39 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">1784eee7ecd8308203aa680bd0d92679</guid>
       <itunes:duration>153</itunes:duration>
     </item>
+      <item>
+      <title>gpg -e prompt.txt: Belfort Encrypts Llama While Anthropic Hits Pause (60 Days)</title>
+      <pubDate>Wed, 02 Dec 2026 06:29:38 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
+• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
+• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
+• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
+• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Frontier Lab Safety Pauses:</strong> Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.</li>
+  <li><strong>Floodgates Speculative Decoding:</strong> A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.</li>
+  <li><strong>Encrypted Inference &amp; Automated Bug Hunting:</strong> Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.</li>
+  <li><strong>OpenRouter Spend Shift &amp; Weight Synthesis:</strong> Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.</li>
+  <li><strong>Cursor Rebrands to Grok Build:</strong> Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
+• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
+• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
+• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
+• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261202_tldr_3.mp3" length="2460022" type="audio/mpeg"/>
+      <guid isPermaLink="false">90a165edb2ce03e4ea8a8e9a93cff37b</guid>
+      <itunes:duration>154</itunes:duration>
+    </item>
   </channel>
 </rss>
