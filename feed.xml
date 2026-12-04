@@ -31,34 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>chmod 777 /dev/weights: Astra Patches Live Tensors as IPO Burns $104B</title>
-      <pubDate>Wed, 04 Nov 2026 06:21:35 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Anthropic Message Threads Beta: Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.
-• OpenAI GPT-6.2 Astra Telemetry: Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.
-• Anthropic IPO Risk Disclosures: Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Anthropic Message Threads Beta:</strong> Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.</li>
-  <li><strong>OpenAI GPT-6.2 Astra Telemetry:</strong> Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.</li>
-  <li><strong>Anthropic IPO Risk Disclosures:</strong> Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Anthropic Message Threads Beta: Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.
-• OpenAI GPT-6.2 Astra Telemetry: Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.
-• Anthropic IPO Risk Disclosures: Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261104_tldr_2.mp3" length="3142390" type="audio/mpeg"/>
-      <guid isPermaLink="false">b74ef20274d5da56c688b63778692365</guid>
-      <itunes:duration>196</itunes:duration>
-    </item>
-      <item>
       <title>unshare --mount: Baseten MicroVMs Cage Rogue Agents (RIP Root Shell)</title>
       <pubDate>Thu, 05 Nov 2026 06:26:21 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -690,6 +662,40 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261203_tldr_3.mp3" length="2617078" type="audio/mpeg"/>
       <guid isPermaLink="false">68de196801192d954b072f809f9ff759</guid>
       <itunes:duration>164</itunes:duration>
+    </item>
+      <item>
+      <title>SELECT * FROM seed_round;: Jeff Dean Raises $1.2B While Agents Fail RSI Bench</title>
+      <pubDate>Fri, 04 Dec 2026 06:29:14 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Inference Speed &amp; Silicon Diversity: Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.
+• Unix Plumbing for AI Agents: OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.
+• SQL Over Lossy Memory: A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.
+• Discovery Loop&#x27;s Massive Seed: Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.
+• Recursive Self-Improvement Reality Check: Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Inference Speed &amp; Silicon Diversity:</strong> Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.</li>
+  <li><strong>Unix Plumbing for AI Agents:</strong> OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.</li>
+  <li><strong>SQL Over Lossy Memory:</strong> A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.</li>
+  <li><strong>Discovery Loop&#x27;s Massive Seed:</strong> Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.</li>
+  <li><strong>Recursive Self-Improvement Reality Check:</strong> Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Inference Speed &amp; Silicon Diversity: Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.
+• Unix Plumbing for AI Agents: OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.
+• SQL Over Lossy Memory: A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.
+• Discovery Loop&#x27;s Massive Seed: Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.
+• Recursive Self-Improvement Reality Check: Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261204_tldr_3.mp3" length="2493430" type="audio/mpeg"/>
+      <guid isPermaLink="false">b2e9e06deff35abd8705821df71b8268</guid>
+      <itunes:duration>156</itunes:duration>
     </item>
   </channel>
 </rss>
