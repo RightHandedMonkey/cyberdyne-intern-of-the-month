@@ -31,34 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>unshare --mount: Baseten MicroVMs Cage Rogue Agents (RIP Root Shell)</title>
-      <pubDate>Thu, 05 Nov 2026 06:26:21 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Apple Opens Siri AI Context to Developers: Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.
-• Baseten Deploys MicroVM Sandboxes for Agents: Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.
-• Zero-Knowledge SNARKs Enable Provable Inference: Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Apple Opens Siri AI Context to Developers:</strong> Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.</li>
-  <li><strong>Baseten Deploys MicroVM Sandboxes for Agents:</strong> Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.</li>
-  <li><strong>Zero-Knowledge SNARKs Enable Provable Inference:</strong> Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Apple Opens Siri AI Context to Developers: Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.
-• Baseten Deploys MicroVM Sandboxes for Agents: Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.
-• Zero-Knowledge SNARKs Enable Provable Inference: Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261105_tldr_3.mp3" length="3207670" type="audio/mpeg"/>
-      <guid isPermaLink="false">29ee0e52deb3a6519a2b0be541670280</guid>
-      <itunes:duration>200</itunes:duration>
-    </item>
-      <item>
       <title>setuid(0): OpenAI Weaponizes 948 Linux Kernel 0-Days (RIP LKML)</title>
       <pubDate>Fri, 06 Nov 2026 06:25:54 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -696,6 +668,37 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261204_tldr_3.mp3" length="2493430" type="audio/mpeg"/>
       <guid isPermaLink="false">b2e9e06deff35abd8705821df71b8268</guid>
       <itunes:duration>156</itunes:duration>
+    </item>
+      <item>
+      <title>chmod 000 weights.bin: AWS Logs 800% MCP Attack Surge (13-Min Breach)</title>
+      <pubDate>Sat, 05 Dec 2026 06:25:29 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Qwen4-35B-A3B &amp; Gemini Cache Updates: Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.
+• Cognition&#x27;s $78B Valuation &amp; MiniMax M4: Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.
+• Inference Infrastructure Under Siege: AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.
+• Runtime Guardrails &amp; Honeytokens: Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Qwen4-35B-A3B &amp; Gemini Cache Updates:</strong> Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.</li>
+  <li><strong>Cognition&#x27;s $78B Valuation &amp; MiniMax M4:</strong> Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.</li>
+  <li><strong>Inference Infrastructure Under Siege:</strong> AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.</li>
+  <li><strong>Runtime Guardrails &amp; Honeytokens:</strong> Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Qwen4-35B-A3B &amp; Gemini Cache Updates: Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.
+• Cognition&#x27;s $78B Valuation &amp; MiniMax M4: Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.
+• Inference Infrastructure Under Siege: AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.
+• Runtime Guardrails &amp; Honeytokens: Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261205_tldr_3.mp3" length="2778742" type="audio/mpeg"/>
+      <guid isPermaLink="false">d86362ca74202541b955bf8063b9afe4</guid>
+      <itunes:duration>174</itunes:duration>
     </item>
   </channel>
 </rss>
