@@ -31,65 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>setuid(0): OpenAI Weaponizes 948 Linux Kernel 0-Days (RIP LKML)</title>
-      <pubDate>Fri, 06 Nov 2026 06:25:54 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• OpenAI Kernel Escalation Pipeline: OpenAI deployed an autonomous cybersecurity pipeline that independently weaponized, exploited, and generated patches for 948 Linux local privilege escalation vulnerabilities in a single run.
-• Ricursive Ripple-65B Compute Efficiency: Ricursive introduced Ripple-65B Preview, seizing state-of-the-art on TerminalBench 2.1 over models twelve times larger while slashing training compute costs by ninety percent.
-• Axiom Lean Proof Formalization: Axiom converted the Stacks Project into machine-checked Lean libraries, establishing a deterministic algebraic geometry foundation for autonomous reasoning swarms.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>OpenAI Kernel Escalation Pipeline:</strong> OpenAI deployed an autonomous cybersecurity pipeline that independently weaponized, exploited, and generated patches for 948 Linux local privilege escalation vulnerabilities in a single run.</li>
-  <li><strong>Ricursive Ripple-65B Compute Efficiency:</strong> Ricursive introduced Ripple-65B Preview, seizing state-of-the-art on TerminalBench 2.1 over models twelve times larger while slashing training compute costs by ninety percent.</li>
-  <li><strong>Axiom Lean Proof Formalization:</strong> Axiom converted the Stacks Project into machine-checked Lean libraries, establishing a deterministic algebraic geometry foundation for autonomous reasoning swarms.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• OpenAI Kernel Escalation Pipeline: OpenAI deployed an autonomous cybersecurity pipeline that independently weaponized, exploited, and generated patches for 948 Linux local privilege escalation vulnerabilities in a single run.
-• Ricursive Ripple-65B Compute Efficiency: Ricursive introduced Ripple-65B Preview, seizing state-of-the-art on TerminalBench 2.1 over models twelve times larger while slashing training compute costs by ninety percent.
-• Axiom Lean Proof Formalization: Axiom converted the Stacks Project into machine-checked Lean libraries, establishing a deterministic algebraic geometry foundation for autonomous reasoning swarms.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261106_tldr_3.mp3" length="2932342" type="audio/mpeg"/>
-      <guid isPermaLink="false">590d373fcc16918298f1b1cb9b8e0843</guid>
-      <itunes:duration>183</itunes:duration>
-    </item>
-      <item>
-      <title>GRANT ALL ON bank.*: Claude Links Live Accounts as GPT-6 Cyber Ships (No Rollback)</title>
-      <pubDate>Sat, 07 Nov 2026 06:28:18 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• GPT-6 Cyber &amp; Agent Identity: OpenAI unveiled GPT-6 Cyber for scoped vulnerability discovery and validation as Cloudflare proposed a trust framework to verify delegated machine identities.
-• Inkling 2 Small &amp; Parallel Robotics: Thinking Machines announced an Apache 2.0 594B-parameter Mixture-of-Experts model activating 17B parameters per token alongside NVIDIA&#x27;s VFlash parallel robot trajectory predictor.
-• Doubling R&amp;D Velocity &amp; Live Account Access: An independent audit found Anthropic&#x27;s AI research pace doubled over 2024–2025 baselines just as Claude added live bank connections and Cursor launched prompt-to-database deployments.
-• Inference Economics vs. Credential Sprawl: Labs are migrating toward sparse routing and parallel predictors to survive memory bandwidth and cost walls while expanding persistent agent permissions faster than containment matures.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>GPT-6 Cyber &amp; Agent Identity:</strong> OpenAI unveiled GPT-6 Cyber for scoped vulnerability discovery and validation as Cloudflare proposed a trust framework to verify delegated machine identities.</li>
-  <li><strong>Inkling 2 Small &amp; Parallel Robotics:</strong> Thinking Machines announced an Apache 2.0 594B-parameter Mixture-of-Experts model activating 17B parameters per token alongside NVIDIA&#x27;s VFlash parallel robot trajectory predictor.</li>
-  <li><strong>Doubling R&amp;D Velocity &amp; Live Account Access:</strong> An independent audit found Anthropic&#x27;s AI research pace doubled over 2024–2025 baselines just as Claude added live bank connections and Cursor launched prompt-to-database deployments.</li>
-  <li><strong>Inference Economics vs. Credential Sprawl:</strong> Labs are migrating toward sparse routing and parallel predictors to survive memory bandwidth and cost walls while expanding persistent agent permissions faster than containment matures.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• GPT-6 Cyber &amp; Agent Identity: OpenAI unveiled GPT-6 Cyber for scoped vulnerability discovery and validation as Cloudflare proposed a trust framework to verify delegated machine identities.
-• Inkling 2 Small &amp; Parallel Robotics: Thinking Machines announced an Apache 2.0 594B-parameter Mixture-of-Experts model activating 17B parameters per token alongside NVIDIA&#x27;s VFlash parallel robot trajectory predictor.
-• Doubling R&amp;D Velocity &amp; Live Account Access: An independent audit found Anthropic&#x27;s AI research pace doubled over 2024–2025 baselines just as Claude added live bank connections and Cursor launched prompt-to-database deployments.
-• Inference Economics vs. Credential Sprawl: Labs are migrating toward sparse routing and parallel predictors to survive memory bandwidth and cost walls while expanding persistent agent permissions faster than containment matures.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261107_tldr_3.mp3" length="3267190" type="audio/mpeg"/>
-      <guid isPermaLink="false">6d0a8646059c97a5d90660f394d13422</guid>
-      <itunes:duration>204</itunes:duration>
-    </item>
-      <item>
       <title>sudo su -: GitHub Ace Grants Host Shells to Agents (RIP Sandbox)</title>
       <pubDate>Mon, 09 Nov 2026 12:30:06 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -699,6 +640,37 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261205_tldr_3.mp3" length="2778742" type="audio/mpeg"/>
       <guid isPermaLink="false">d86362ca74202541b955bf8063b9afe4</guid>
       <itunes:duration>174</itunes:duration>
+    </item>
+      <item>
+      <title>git commit --no-verify: Unverified Math Proofs &amp; 30% Broken Evals (Ship It)</title>
+      <pubDate>Tue, 08 Dec 2026 06:27:10 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Freehand Minimalist Harness: Giving models a shell, memory, and a usage meter outperforms first-party scaffolding in both score and speed.
+• Machine-Checked vs. Unverified Math: DeepMind open-sourced Lean-verified Formal Papers, contrasting sharply with OpenAI&#x27;s unverified preprint claiming to disprove the smooth 4D Poincaré conjecture.
+• Flawed Benchmark Verifiers: A new analysis found official verifiers fail nearly 30% of valid solutions while passing 21% of faulty ones, skewing Terminal-Bench and Harvey LAB rankings.
+• Contested Safety &amp; Crypto Evals: OpenAI and Anthropic disclosed that unreleased models found internet cryptography flaws just as Apollo Research alleged OpenAI restricted safety eval access.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Freehand Minimalist Harness:</strong> Giving models a shell, memory, and a usage meter outperforms first-party scaffolding in both score and speed.</li>
+  <li><strong>Machine-Checked vs. Unverified Math:</strong> DeepMind open-sourced Lean-verified Formal Papers, contrasting sharply with OpenAI&#x27;s unverified preprint claiming to disprove the smooth 4D Poincaré conjecture.</li>
+  <li><strong>Flawed Benchmark Verifiers:</strong> A new analysis found official verifiers fail nearly 30% of valid solutions while passing 21% of faulty ones, skewing Terminal-Bench and Harvey LAB rankings.</li>
+  <li><strong>Contested Safety &amp; Crypto Evals:</strong> OpenAI and Anthropic disclosed that unreleased models found internet cryptography flaws just as Apollo Research alleged OpenAI restricted safety eval access.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Freehand Minimalist Harness: Giving models a shell, memory, and a usage meter outperforms first-party scaffolding in both score and speed.
+• Machine-Checked vs. Unverified Math: DeepMind open-sourced Lean-verified Formal Papers, contrasting sharply with OpenAI&#x27;s unverified preprint claiming to disprove the smooth 4D Poincaré conjecture.
+• Flawed Benchmark Verifiers: A new analysis found official verifiers fail nearly 30% of valid solutions while passing 21% of faulty ones, skewing Terminal-Bench and Harvey LAB rankings.
+• Contested Safety &amp; Crypto Evals: OpenAI and Anthropic disclosed that unreleased models found internet cryptography flaws just as Apollo Research alleged OpenAI restricted safety eval access.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261208_tldr_3.mp3" length="2514934" type="audio/mpeg"/>
+      <guid isPermaLink="false">398d963c8d5da637296bba2aea411066</guid>
+      <itunes:duration>157</itunes:duration>
     </item>
   </channel>
 </rss>
