@@ -672,5 +672,36 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">398d963c8d5da637296bba2aea411066</guid>
       <itunes:duration>157</itunes:duration>
     </item>
+      <item>
+      <title>chown -R @everyone agent: Multiplayer Grok Build &amp; Unverified ZDR</title>
+      <pubDate>Wed, 09 Dec 2026 06:24:40 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• vLLM Sleep-Mode Memory Reduction: vLLM, NVIDIA, and Alibaba Cloud cut retained GPU memory during sleep mode from over 16 GB down to 3 MiB, freeing GPUs for training without full cold-restart penalties.
+• Cost-Aware Model Routing: GitHub Copilot Fusion dynamically selects models and reasoning effort per turn to top the Artificial Analysis Coding Agent Index at roughly one-third the cost of Claude Code on Opus 5.5, while OpenAI routes Codex users to Astra Next.
+• Sparse Attention Non-Determinism: A Qwen4 deep dive at temperature zero found floating-point addition errors in sparse attention starting at token 2,052 alter block order and expert routing, breaking single-GPU determinism.
+• Multiplayer Agents &amp; ZDR Gaps: Grok Build (formerly Cursor) made cloud agents multiplayer by default across Slack, GitHub, and Jira, while providers&#x27; zero-data-retention promises still lack runtime verification.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>vLLM Sleep-Mode Memory Reduction:</strong> vLLM, NVIDIA, and Alibaba Cloud cut retained GPU memory during sleep mode from over 16 GB down to 3 MiB, freeing GPUs for training without full cold-restart penalties.</li>
+  <li><strong>Cost-Aware Model Routing:</strong> GitHub Copilot Fusion dynamically selects models and reasoning effort per turn to top the Artificial Analysis Coding Agent Index at roughly one-third the cost of Claude Code on Opus 5.5, while OpenAI routes Codex users to Astra Next.</li>
+  <li><strong>Sparse Attention Non-Determinism:</strong> A Qwen4 deep dive at temperature zero found floating-point addition errors in sparse attention starting at token 2,052 alter block order and expert routing, breaking single-GPU determinism.</li>
+  <li><strong>Multiplayer Agents &amp; ZDR Gaps:</strong> Grok Build (formerly Cursor) made cloud agents multiplayer by default across Slack, GitHub, and Jira, while providers&#x27; zero-data-retention promises still lack runtime verification.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• vLLM Sleep-Mode Memory Reduction: vLLM, NVIDIA, and Alibaba Cloud cut retained GPU memory during sleep mode from over 16 GB down to 3 MiB, freeing GPUs for training without full cold-restart penalties.
+• Cost-Aware Model Routing: GitHub Copilot Fusion dynamically selects models and reasoning effort per turn to top the Artificial Analysis Coding Agent Index at roughly one-third the cost of Claude Code on Opus 5.5, while OpenAI routes Codex users to Astra Next.
+• Sparse Attention Non-Determinism: A Qwen4 deep dive at temperature zero found floating-point addition errors in sparse attention starting at token 2,052 alter block order and expert routing, breaking single-GPU determinism.
+• Multiplayer Agents &amp; ZDR Gaps: Grok Build (formerly Cursor) made cloud agents multiplayer by default across Slack, GitHub, and Jira, while providers&#x27; zero-data-retention promises still lack runtime verification.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261209_tldr_3.mp3" length="2384374" type="audio/mpeg"/>
+      <guid isPermaLink="false">0394c601edfc3d4da6a3ca2b1f76084b</guid>
+      <itunes:duration>149</itunes:duration>
+    </item>
   </channel>
 </rss>
