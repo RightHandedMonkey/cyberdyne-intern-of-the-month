@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>sudo su -: GitHub Ace Grants Host Shells to Agents (RIP Sandbox)</title>
-      <pubDate>Mon, 09 Nov 2026 12:30:06 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Aaronson-Ambainis Conjecture Proved: Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.
-• Offline Agent Memory Architecture: Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.
-• GitHub Next Launches Ace: A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.
-• OpenAI Secures $11B Round: OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Aaronson-Ambainis Conjecture Proved:</strong> Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.</li>
-  <li><strong>Offline Agent Memory Architecture:</strong> Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.</li>
-  <li><strong>GitHub Next Launches Ace:</strong> A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.</li>
-  <li><strong>OpenAI Secures $11B Round:</strong> OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Aaronson-Ambainis Conjecture Proved: Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.
-• Offline Agent Memory Architecture: Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.
-• GitHub Next Launches Ace: A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.
-• OpenAI Secures $11B Round: OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261109_tldr_1.mp3" length="2773750" type="audio/mpeg"/>
-      <guid isPermaLink="false">4f8867cdec780cbb0a1172d5b1fda88c</guid>
-      <itunes:duration>173</itunes:duration>
-    </item>
-      <item>
       <title>Claude Fable 5.2 ✨, Meta Ember 🤖, Google’s new TPUs ⚡</title>
       <pubDate>Wed, 11 Nov 2026 06:28:09 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -702,6 +671,37 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261209_tldr_3.mp3" length="2384374" type="audio/mpeg"/>
       <guid isPermaLink="false">0394c601edfc3d4da6a3ca2b1f76084b</guid>
       <itunes:duration>149</itunes:duration>
+    </item>
+      <item>
+      <title>ssh-keygen -t agent: Scoped OAuth Tokens &amp; 0.008% Update-Aware RL (Benign?)</title>
+      <pubDate>Thu, 10 Dec 2026 06:24:40 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Multimodal &amp; Compact Models: Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.
+• Agent Least-Privilege Security: Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.
+• Leaner Agent Harnesses: New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.
+• Update-Aware RL &amp; Regulatory Moats: OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Multimodal &amp; Compact Models:</strong> Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.</li>
+  <li><strong>Agent Least-Privilege Security:</strong> Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.</li>
+  <li><strong>Leaner Agent Harnesses:</strong> New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.</li>
+  <li><strong>Update-Aware RL &amp; Regulatory Moats:</strong> OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Multimodal &amp; Compact Models: Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.
+• Agent Least-Privilege Security: Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.
+• Leaner Agent Harnesses: New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.
+• Update-Aware RL &amp; Regulatory Moats: OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261210_tldr_3.mp3" length="2663158" type="audio/mpeg"/>
+      <guid isPermaLink="false">948c7b0e9720080c81ce2ef053d97494</guid>
+      <itunes:duration>166</itunes:duration>
     </item>
   </channel>
 </rss>
