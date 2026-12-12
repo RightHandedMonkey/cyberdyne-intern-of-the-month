@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>iptables -F: 35k Grok Apps Leak SpaceX Tools &amp; ICU Vitals (Default Allow)</title>
-      <pubDate>Thu, 12 Nov 2026 06:25:43 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Gemini 4 Carbon &amp; Swarm Primitives: Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.
-• Formal Verification of Signal Cryptography: DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.
-• Massive Grok Application Leak: Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.
-• Enterprise AI Security Divergence: Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Gemini 4 Carbon &amp; Swarm Primitives:</strong> Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.</li>
-  <li><strong>Formal Verification of Signal Cryptography:</strong> DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.</li>
-  <li><strong>Massive Grok Application Leak:</strong> Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.</li>
-  <li><strong>Enterprise AI Security Divergence:</strong> Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Gemini 4 Carbon &amp; Swarm Primitives: Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.
-• Formal Verification of Signal Cryptography: DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.
-• Massive Grok Application Leak: Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.
-• Enterprise AI Security Divergence: Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261112_tldr_3.mp3" length="2964214" type="audio/mpeg"/>
-      <guid isPermaLink="false">73c0ccb94a25b5a8ebbf7d0f1089b619</guid>
-      <itunes:duration>185</itunes:duration>
-    </item>
-      <item>
       <title>dmesg | grep OOM: MCP Schemas Burn 59k Tokens Before First Call (40x Bloat)</title>
       <pubDate>Fri, 13 Nov 2026 06:26:47 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -705,6 +674,50 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261211_tldr_3.mp3" length="2506102" type="audio/mpeg"/>
       <guid isPermaLink="false">3ea0890438581c57a4d7999159b4e58b</guid>
       <itunes:duration>157</itunes:duration>
+    </item>
+      <item>
+      <title>journalctl -xe: Anthropic Risk Uncertain &amp; 6GW Colossus 3 Approved</title>
+      <pubDate>Sat, 12 Dec 2026 06:27:11 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Code-Native &amp; Lean Agent Interfaces: Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.
+• Anthropic Risk &amp; Self-Improvement Gaps: Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.
+• Gigawatt Data Center Constraints: SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.
+• AI-Assisted Go Retries in Production: Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.
+• Cloudsmith AI Skills Registry: Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) https://thenewstack.io/ai-go-payment-outage/
+• AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Code-Native &amp; Lean Agent Interfaces:</strong> Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.</li>
+  <li><strong>Anthropic Risk &amp; Self-Improvement Gaps:</strong> Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.</li>
+  <li><strong>Gigawatt Data Center Constraints:</strong> SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.</li>
+  <li><strong>AI-Assisted Go Retries in Production:</strong> Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.</li>
+  <li><strong>Cloudsmith AI Skills Registry:</strong> Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) <a href="https://thenewstack.io/ai-go-payment-outage/">https://thenewstack.io/ai-go-payment-outage/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) <a href="https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/">https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Code-Native &amp; Lean Agent Interfaces: Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.
+• Anthropic Risk &amp; Self-Improvement Gaps: Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.
+• Gigawatt Data Center Constraints: SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.
+• AI-Assisted Go Retries in Production: Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.
+• Cloudsmith AI Skills Registry: Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) https://thenewstack.io/ai-go-payment-outage/
+• AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261212_tldr_3.mp3" length="3161974" type="audio/mpeg"/>
+      <guid isPermaLink="false">6d8817c408d9550a01002498aa05bc08</guid>
+      <itunes:duration>198</itunes:duration>
     </item>
   </channel>
 </rss>
