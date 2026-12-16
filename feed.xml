@@ -701,5 +701,49 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">1043bdd2e84a8d04d5b205adf68ae0c8</guid>
       <itunes:duration>195</itunes:duration>
     </item>
+      <item>
+      <title>terraform apply -auto-approve: 10x Faster Mac Agents &amp; Omitted Astra Evals</title>
+      <pubDate>Wed, 16 Dec 2026 06:28:05 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Multi-Agent Subtask Delegation: Pairing Gemini 4 Neon with DeepSeek-V4.1-Flash hits a 53.1% success rate and beats hosted routers on cost through tight hand-offs and warm prompt caches.
+• Formal Verification via Lean: Meta&#x27;s code-proof skill lets coding agents prove code satisfies safety rules for all inputs directly inside the Lean proof assistant.
+• Desktop Autonomy vs. Thin Auditing: OpenAI&#x27;s Skydive speeds up Mac control 10x and Google expands cross-app Gemini agents, while GPT-6.3 Astra&#x27;s system card omits external evals and shows declining chain-of-thought monitorability.
+• Shrinking Inference Moats: AI agents are lowering the cost for competitors to replicate known inference optimizations, pushing teams toward hardware specialization.
+• Agentic Velocity &amp; Talent Tradeoffs: Incident.io figures show fewer bugs per change but more total incidents, while LeadDev reports junior engineers are shipping agent-written code without building core debugging fundamentals.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Junior engineers are shipping without learning (LeadDev) https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning
+• AI &amp; Engineering Leadership Trends: Fewer bugs per change, more incidents: the math of agentic development (The New Stack) https://thenewstack.io/agentic-development-incident-math/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Multi-Agent Subtask Delegation:</strong> Pairing Gemini 4 Neon with DeepSeek-V4.1-Flash hits a 53.1% success rate and beats hosted routers on cost through tight hand-offs and warm prompt caches.</li>
+  <li><strong>Formal Verification via Lean:</strong> Meta&#x27;s code-proof skill lets coding agents prove code satisfies safety rules for all inputs directly inside the Lean proof assistant.</li>
+  <li><strong>Desktop Autonomy vs. Thin Auditing:</strong> OpenAI&#x27;s Skydive speeds up Mac control 10x and Google expands cross-app Gemini agents, while GPT-6.3 Astra&#x27;s system card omits external evals and shows declining chain-of-thought monitorability.</li>
+  <li><strong>Shrinking Inference Moats:</strong> AI agents are lowering the cost for competitors to replicate known inference optimizations, pushing teams toward hardware specialization.</li>
+  <li><strong>Agentic Velocity &amp; Talent Tradeoffs:</strong> Incident.io figures show fewer bugs per change but more total incidents, while LeadDev reports junior engineers are shipping agent-written code without building core debugging fundamentals.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Junior engineers are shipping without learning (LeadDev) <a href="https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning">https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Fewer bugs per change, more incidents: the math of agentic development (The New Stack) <a href="https://thenewstack.io/agentic-development-incident-math/">https://thenewstack.io/agentic-development-incident-math/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Multi-Agent Subtask Delegation: Pairing Gemini 4 Neon with DeepSeek-V4.1-Flash hits a 53.1% success rate and beats hosted routers on cost through tight hand-offs and warm prompt caches.
+• Formal Verification via Lean: Meta&#x27;s code-proof skill lets coding agents prove code satisfies safety rules for all inputs directly inside the Lean proof assistant.
+• Desktop Autonomy vs. Thin Auditing: OpenAI&#x27;s Skydive speeds up Mac control 10x and Google expands cross-app Gemini agents, while GPT-6.3 Astra&#x27;s system card omits external evals and shows declining chain-of-thought monitorability.
+• Shrinking Inference Moats: AI agents are lowering the cost for competitors to replicate known inference optimizations, pushing teams toward hardware specialization.
+• Agentic Velocity &amp; Talent Tradeoffs: Incident.io figures show fewer bugs per change but more total incidents, while LeadDev reports junior engineers are shipping agent-written code without building core debugging fundamentals.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Junior engineers are shipping without learning (LeadDev) https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning
+• AI &amp; Engineering Leadership Trends: Fewer bugs per change, more incidents: the math of agentic development (The New Stack) https://thenewstack.io/agentic-development-incident-math/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261216_tldr_3.mp3" length="3089782" type="audio/mpeg"/>
+      <guid isPermaLink="false">c341193400cff0dcbb9734bcd8e19d8d</guid>
+      <itunes:duration>193</itunes:duration>
+    </item>
   </channel>
 </rss>
