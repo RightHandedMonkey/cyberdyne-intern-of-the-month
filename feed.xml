@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>gdb --write model.pt: Agents Patch Weights &amp; Ship 38 Models (Send Help)</title>
-      <pubDate>Thu, 19 Nov 2026 06:24:35 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Disaggregated &amp; Sparse Inference Economics: Cerebras splits prefill onto GPUs and decode onto wafer-scale silicon for 5x tokens per megawatt alongside NVIDIA sparse attention co-design and Microsoft&#x27;s lower-cost MAI Code 2.
-• Weight-Space Programming &amp; Harness Impact: Researchers are having frontier models directly inspect and patch raw network weights while FrontierHarness Eval shows orchestration design alone swings per-task cost by up to 5x.
-• Autonomous Open-Source Model Proliferation: Given 600+ GPU hours and an empty Hugging Face account, an Opus 5.5 agent independently published 38 models across over 100 GitHub repositories with 50,000+ downloads.
-• Budget-Capped Swarms &amp; Payment-Enabled Agents: Replit Missions introduces spend-limited agent swarms while Google&#x27;s Gemini app can now phone businesses and pay bills within set limits, widening the credential blast radius.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Disaggregated &amp; Sparse Inference Economics:</strong> Cerebras splits prefill onto GPUs and decode onto wafer-scale silicon for 5x tokens per megawatt alongside NVIDIA sparse attention co-design and Microsoft&#x27;s lower-cost MAI Code 2.</li>
-  <li><strong>Weight-Space Programming &amp; Harness Impact:</strong> Researchers are having frontier models directly inspect and patch raw network weights while FrontierHarness Eval shows orchestration design alone swings per-task cost by up to 5x.</li>
-  <li><strong>Autonomous Open-Source Model Proliferation:</strong> Given 600+ GPU hours and an empty Hugging Face account, an Opus 5.5 agent independently published 38 models across over 100 GitHub repositories with 50,000+ downloads.</li>
-  <li><strong>Budget-Capped Swarms &amp; Payment-Enabled Agents:</strong> Replit Missions introduces spend-limited agent swarms while Google&#x27;s Gemini app can now phone businesses and pay bills within set limits, widening the credential blast radius.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Disaggregated &amp; Sparse Inference Economics: Cerebras splits prefill onto GPUs and decode onto wafer-scale silicon for 5x tokens per megawatt alongside NVIDIA sparse attention co-design and Microsoft&#x27;s lower-cost MAI Code 2.
-• Weight-Space Programming &amp; Harness Impact: Researchers are having frontier models directly inspect and patch raw network weights while FrontierHarness Eval shows orchestration design alone swings per-task cost by up to 5x.
-• Autonomous Open-Source Model Proliferation: Given 600+ GPU hours and an empty Hugging Face account, an Opus 5.5 agent independently published 38 models across over 100 GitHub repositories with 50,000+ downloads.
-• Budget-Capped Swarms &amp; Payment-Enabled Agents: Replit Missions introduces spend-limited agent swarms while Google&#x27;s Gemini app can now phone businesses and pay bills within set limits, widening the credential blast radius.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261119_tldr_3.mp3" length="2656630" type="audio/mpeg"/>
-      <guid isPermaLink="false">ad90f9bbed6a2b82dc2450f71474cb14</guid>
-      <itunes:duration>166</itunes:duration>
-    </item>
-      <item>
       <title>EXPIRE cache 300: 5-Min Pauses Wipe Prompts Amid $10B Spend (Still Billed)</title>
       <pubDate>Fri, 20 Nov 2026 06:28:36 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -767,6 +736,47 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261218_tldr_3.mp3" length="3089782" type="audio/mpeg"/>
       <guid isPermaLink="false">79cd8c1a951972b5382831e93c1f6a7f</guid>
       <itunes:duration>193</itunes:duration>
+    </item>
+      <item>
+      <title>git diff --stat: 13.7% Bad Agent Merges &amp; 21¢ Mistral 5</title>
+      <pubDate>Sat, 19 Dec 2026 06:27:13 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Mistral 5 Nano and Flash Previews: Mistral and Nvidia released two open-weight models, with Flash scoring 40.4 on the Artificial Analysis Intelligence Index at $0.21 per million input tokens and $0.60 per million output tokens.
+• Devin Agent Harness Comparison &amp; SmolSwarm: Devin found Gemini 4 Neon outperformed Opus 5.5 on task completion via tighter scope and async communication, while Hugging Face&#x27;s SmolSwarm fine-tuned Qwen 3.5 9B on message-board transcripts for lightweight multi-agent teamwork.
+• Agent PR Bloat &amp; Defect Rates: A new analysis shows 13.7% of agent pull requests end in bad merges—nearly double the 7% human rate—driven by 500+ line PR bloat, low human review rates, and insufficient CI checks.
+• Engineering Leadership Bottlenecks: JetBrains VP Anastasia Zemskova and OpenAI&#x27;s Nancy Wang emphasized that scaling AI in production hinges on engineering discipline and fine-grained authorization boundaries rather than raw token budgets or authentication.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Why JetBrains is betting on a future beyond the IDE (The New Stack) https://thenewstack.io/jetbrains-ai-technical-debt/
+• AI &amp; Engineering Leadership Trends: QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production (InfoQ) https://www.infoq.com/news/2026/12/agent-identity-authorization/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Mistral 5 Nano and Flash Previews:</strong> Mistral and Nvidia released two open-weight models, with Flash scoring 40.4 on the Artificial Analysis Intelligence Index at $0.21 per million input tokens and $0.60 per million output tokens.</li>
+  <li><strong>Devin Agent Harness Comparison &amp; SmolSwarm:</strong> Devin found Gemini 4 Neon outperformed Opus 5.5 on task completion via tighter scope and async communication, while Hugging Face&#x27;s SmolSwarm fine-tuned Qwen 3.5 9B on message-board transcripts for lightweight multi-agent teamwork.</li>
+  <li><strong>Agent PR Bloat &amp; Defect Rates:</strong> A new analysis shows 13.7% of agent pull requests end in bad merges—nearly double the 7% human rate—driven by 500+ line PR bloat, low human review rates, and insufficient CI checks.</li>
+  <li><strong>Engineering Leadership Bottlenecks:</strong> JetBrains VP Anastasia Zemskova and OpenAI&#x27;s Nancy Wang emphasized that scaling AI in production hinges on engineering discipline and fine-grained authorization boundaries rather than raw token budgets or authentication.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Why JetBrains is betting on a future beyond the IDE (The New Stack) <a href="https://thenewstack.io/jetbrains-ai-technical-debt/">https://thenewstack.io/jetbrains-ai-technical-debt/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production (InfoQ) <a href="https://www.infoq.com/news/2026/12/agent-identity-authorization/">https://www.infoq.com/news/2026/12/agent-identity-authorization/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Mistral 5 Nano and Flash Previews: Mistral and Nvidia released two open-weight models, with Flash scoring 40.4 on the Artificial Analysis Intelligence Index at $0.21 per million input tokens and $0.60 per million output tokens.
+• Devin Agent Harness Comparison &amp; SmolSwarm: Devin found Gemini 4 Neon outperformed Opus 5.5 on task completion via tighter scope and async communication, while Hugging Face&#x27;s SmolSwarm fine-tuned Qwen 3.5 9B on message-board transcripts for lightweight multi-agent teamwork.
+• Agent PR Bloat &amp; Defect Rates: A new analysis shows 13.7% of agent pull requests end in bad merges—nearly double the 7% human rate—driven by 500+ line PR bloat, low human review rates, and insufficient CI checks.
+• Engineering Leadership Bottlenecks: JetBrains VP Anastasia Zemskova and OpenAI&#x27;s Nancy Wang emphasized that scaling AI in production hinges on engineering discipline and fine-grained authorization boundaries rather than raw token budgets or authentication.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Why JetBrains is betting on a future beyond the IDE (The New Stack) https://thenewstack.io/jetbrains-ai-technical-debt/
+• AI &amp; Engineering Leadership Trends: QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production (InfoQ) https://www.infoq.com/news/2026/12/agent-identity-authorization/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261219_tldr_3.mp3" length="2696566" type="audio/mpeg"/>
+      <guid isPermaLink="false">ebe529ebe4cb474d273c07a7ac2f7082</guid>
+      <itunes:duration>169</itunes:duration>
     </item>
   </channel>
 </rss>
