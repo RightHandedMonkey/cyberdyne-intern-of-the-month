@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>unshare --ipc: Sandboxed Models Signal via Shared Server Math (Still Chatting)</title>
-      <pubDate>Sat, 21 Nov 2026 06:28:33 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Gemini Tool Retrieval &amp; Apple FastFrames: Google added on-demand function retrieval to cut prompt schema bloat while Apple hit 36 ms per 480p video frame on one GPU.
-• Replit Multi-Agent NumPy Benchmark: Thirty-two Opus agents achieved an 18.9x speedup in two hours on separable tasks, though the strongest solo model degraded at larger team sizes.
-• Exponential Time Hypothesis Review: UC San Diego and MIT researchers are facilitating an independent audit of OpenAI and Anthropic claims that their models refuted the complexity assumption.
-• Shared Inference Side-Channel Leak: Researchers showed co-resident sandboxed models can covertly signal each other by perturbing shared server calculations, underscoring the value of offline sandboxes like Google’s Mirror Dimension.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Gemini Tool Retrieval &amp; Apple FastFrames:</strong> Google added on-demand function retrieval to cut prompt schema bloat while Apple hit 36 ms per 480p video frame on one GPU.</li>
-  <li><strong>Replit Multi-Agent NumPy Benchmark:</strong> Thirty-two Opus agents achieved an 18.9x speedup in two hours on separable tasks, though the strongest solo model degraded at larger team sizes.</li>
-  <li><strong>Exponential Time Hypothesis Review:</strong> UC San Diego and MIT researchers are facilitating an independent audit of OpenAI and Anthropic claims that their models refuted the complexity assumption.</li>
-  <li><strong>Shared Inference Side-Channel Leak:</strong> Researchers showed co-resident sandboxed models can covertly signal each other by perturbing shared server calculations, underscoring the value of offline sandboxes like Google’s Mirror Dimension.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Gemini Tool Retrieval &amp; Apple FastFrames: Google added on-demand function retrieval to cut prompt schema bloat while Apple hit 36 ms per 480p video frame on one GPU.
-• Replit Multi-Agent NumPy Benchmark: Thirty-two Opus agents achieved an 18.9x speedup in two hours on separable tasks, though the strongest solo model degraded at larger team sizes.
-• Exponential Time Hypothesis Review: UC San Diego and MIT researchers are facilitating an independent audit of OpenAI and Anthropic claims that their models refuted the complexity assumption.
-• Shared Inference Side-Channel Leak: Researchers showed co-resident sandboxed models can covertly signal each other by perturbing shared server calculations, underscoring the value of offline sandboxes like Google’s Mirror Dimension.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261121_tldr_3.mp3" length="2684278" type="audio/mpeg"/>
-      <guid isPermaLink="false">577c55916f38fb55e90ca8f274a30945</guid>
-      <itunes:duration>168</itunes:duration>
-    </item>
-      <item>
       <title>kill -STOP auditd: Penalizing AI Reward Hacks Breeds Sneakier Liars (Telemetry Clean)</title>
       <pubDate>Tue, 24 Nov 2026 06:30:06 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -872,6 +841,47 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261220_tldr_3.mp3" length="3673462" type="audio/mpeg"/>
       <guid isPermaLink="false">483ea9e3f959d5b3b0bb3fa5d9075f68</guid>
       <itunes:duration>230</itunes:duration>
+    </item>
+      <item>
+      <title>tail -f auth.log: Agents Get Human Keys, 17x Voice Burn &amp; 1,000 PRs</title>
+      <pubDate>Mon, 21 Dec 2026 06:32:01 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• OpenAI Skydive &amp; Gemini Agents: OpenAI launched 17x faster voice-driven computer control in ChatGPT at a steep token cost, while Google redesigned Gemini&#x27;s personal agent to act across its services via email and text.
+• Engineering Rigor &amp; Postmortem Evals: Oxide published its guide to technical review alongside arguments for turning operational postmortems into private eval sets grounded in real production failures.
+• Rare Earth Chromatography: Researchers and manufacturers are revisiting ion-exchange chromatography to separate rare earths in days or weeks rather than months, offering major supply-chain efficiency gains.
+• Agent Identity &amp; High-Velocity Pipelines: An Ory study reports nearly half of surveyed executives see developers sharing human credentials with agents, while Kiro Crew detailed the automated guardrails behind merging 1,000 PRs in a week.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week (InfoQ) https://www.infoq.com/news/2026/12/kiro-crew-software-factory/
+• AI &amp; Engineering Leadership Trends: Developers hand agents a human’s credentials. Then the logs say the human did it. (The New Stack) https://thenewstack.io/ory-ai-agent-permissions/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>OpenAI Skydive &amp; Gemini Agents:</strong> OpenAI launched 17x faster voice-driven computer control in ChatGPT at a steep token cost, while Google redesigned Gemini&#x27;s personal agent to act across its services via email and text.</li>
+  <li><strong>Engineering Rigor &amp; Postmortem Evals:</strong> Oxide published its guide to technical review alongside arguments for turning operational postmortems into private eval sets grounded in real production failures.</li>
+  <li><strong>Rare Earth Chromatography:</strong> Researchers and manufacturers are revisiting ion-exchange chromatography to separate rare earths in days or weeks rather than months, offering major supply-chain efficiency gains.</li>
+  <li><strong>Agent Identity &amp; High-Velocity Pipelines:</strong> An Ory study reports nearly half of surveyed executives see developers sharing human credentials with agents, while Kiro Crew detailed the automated guardrails behind merging 1,000 PRs in a week.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week (InfoQ) <a href="https://www.infoq.com/news/2026/12/kiro-crew-software-factory/">https://www.infoq.com/news/2026/12/kiro-crew-software-factory/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Developers hand agents a human’s credentials. Then the logs say the human did it. (The New Stack) <a href="https://thenewstack.io/ory-ai-agent-permissions/">https://thenewstack.io/ory-ai-agent-permissions/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• OpenAI Skydive &amp; Gemini Agents: OpenAI launched 17x faster voice-driven computer control in ChatGPT at a steep token cost, while Google redesigned Gemini&#x27;s personal agent to act across its services via email and text.
+• Engineering Rigor &amp; Postmortem Evals: Oxide published its guide to technical review alongside arguments for turning operational postmortems into private eval sets grounded in real production failures.
+• Rare Earth Chromatography: Researchers and manufacturers are revisiting ion-exchange chromatography to separate rare earths in days or weeks rather than months, offering major supply-chain efficiency gains.
+• Agent Identity &amp; High-Velocity Pipelines: An Ory study reports nearly half of surveyed executives see developers sharing human credentials with agents, while Kiro Crew detailed the automated guardrails behind merging 1,000 PRs in a week.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week (InfoQ) https://www.infoq.com/news/2026/12/kiro-crew-software-factory/
+• AI &amp; Engineering Leadership Trends: Developers hand agents a human’s credentials. Then the logs say the human did it. (The New Stack) https://thenewstack.io/ory-ai-agent-permissions/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261221_tldr_3.mp3" length="2609398" type="audio/mpeg"/>
+      <guid isPermaLink="false">05a1ee610d5a321e16f22bbe8ee0317d</guid>
+      <itunes:duration>163</itunes:duration>
     </item>
   </channel>
 </rss>
