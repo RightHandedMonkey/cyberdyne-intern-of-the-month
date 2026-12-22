@@ -883,5 +883,46 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">05a1ee610d5a321e16f22bbe8ee0317d</guid>
       <itunes:duration>163</itunes:duration>
     </item>
+      <item>
+      <title>env -i ./agent: 30B Local Models, Streamed JSX &amp; Opus Caps</title>
+      <pubDate>Tue, 22 Dec 2026 06:28:59 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Efficient Coding Models Surge: Google&#x27;s Gemini Helium, Meta&#x27;s Muse Glimmer 1.5, and Nvidia&#x27;s Cascade-3 push frontier-grade coding performance into low-cost and 30B single-GPU footprints.
+• Streamed Intelligent UI in ChatGPT: OpenAI replaces static Markdown with server-compiled, client-rendered JSX components alongside full-duplex voice and video in GPT-Live-1.2.
+• Containment and Safety Governance: Anthropic restricts pretraining research on its next Opus model and ships a credential-injecting Agent Proxy while safety leadership shifts at OpenAI and Google.
+• AI Code Velocity Bottlenecks: Reporting from LeadDev and The New Stack shows AI-accelerated coding outpacing downstream testing capacity and automated security scanning.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Banks are shipping AI code faster than they can test it (LeadDev) https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it
+• AI &amp; Engineering Leadership Trends: Scanning more won’t save security teams from the AI vulnerability surge (The New Stack) https://thenewstack.io/beyond-scanning-ai-vulnerabilities/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Efficient Coding Models Surge:</strong> Google&#x27;s Gemini Helium, Meta&#x27;s Muse Glimmer 1.5, and Nvidia&#x27;s Cascade-3 push frontier-grade coding performance into low-cost and 30B single-GPU footprints.</li>
+  <li><strong>Streamed Intelligent UI in ChatGPT:</strong> OpenAI replaces static Markdown with server-compiled, client-rendered JSX components alongside full-duplex voice and video in GPT-Live-1.2.</li>
+  <li><strong>Containment and Safety Governance:</strong> Anthropic restricts pretraining research on its next Opus model and ships a credential-injecting Agent Proxy while safety leadership shifts at OpenAI and Google.</li>
+  <li><strong>AI Code Velocity Bottlenecks:</strong> Reporting from LeadDev and The New Stack shows AI-accelerated coding outpacing downstream testing capacity and automated security scanning.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Banks are shipping AI code faster than they can test it (LeadDev) <a href="https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it">https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Scanning more won’t save security teams from the AI vulnerability surge (The New Stack) <a href="https://thenewstack.io/beyond-scanning-ai-vulnerabilities/">https://thenewstack.io/beyond-scanning-ai-vulnerabilities/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Efficient Coding Models Surge: Google&#x27;s Gemini Helium, Meta&#x27;s Muse Glimmer 1.5, and Nvidia&#x27;s Cascade-3 push frontier-grade coding performance into low-cost and 30B single-GPU footprints.
+• Streamed Intelligent UI in ChatGPT: OpenAI replaces static Markdown with server-compiled, client-rendered JSX components alongside full-duplex voice and video in GPT-Live-1.2.
+• Containment and Safety Governance: Anthropic restricts pretraining research on its next Opus model and ships a credential-injecting Agent Proxy while safety leadership shifts at OpenAI and Google.
+• AI Code Velocity Bottlenecks: Reporting from LeadDev and The New Stack shows AI-accelerated coding outpacing downstream testing capacity and automated security scanning.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Banks are shipping AI code faster than they can test it (LeadDev) https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it
+• AI &amp; Engineering Leadership Trends: Scanning more won’t save security teams from the AI vulnerability surge (The New Stack) https://thenewstack.io/beyond-scanning-ai-vulnerabilities/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261222_tldr_3.mp3" length="2852086" type="audio/mpeg"/>
+      <guid isPermaLink="false">2dea9b1f7da59eea2a9602640f8af44d</guid>
+      <itunes:duration>178</itunes:duration>
+    </item>
   </channel>
 </rss>
