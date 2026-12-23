@@ -924,5 +924,46 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">2dea9b1f7da59eea2a9602640f8af44d</guid>
       <itunes:duration>178</itunes:duration>
     </item>
+      <item>
+      <title>systemctl isolate safety: Opus 5.6, :tee Inference &amp; 75% Fewer Exploits</title>
+      <pubDate>Wed, 23 Dec 2026 06:30:24 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Anthropic Ships Claude 5.6 Models: Opus 5.6 and Sonnet 5.6 launch at unchanged pricing with Opus scoring 65 on the Artificial Analysis Intelligence Index, while sensitive bio, cyber, and pretraining prompts still route to older models.
+• OpenAI Voyager &amp; GPT-6.2 Cyber: GPT-Ada is credited in two physics preprints for simplifying an M-theory accelerating-universe model, while GPT-6.2 Cyber outscores Gemini Titanium on source-free Chrome exploit discovery and patching.
+• Encrypted Inference &amp; Agentic OS Funding: OpenRouter adds :tee hardware-isolated inference so providers cannot read prompts, while Earendil raises $25 million for Pi Roam, an open-source multi-user agentic OS with scoped permissions.
+• Guardrails &amp; Agent Governance: Anthropic&#x27;s updated constitution adopts role-based safety rules, while Google reports a 75 percent drop in successful adversarial attacks across 30 million coding agent actions alongside rising engineer burnout noted by LeadDev.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Google monitored 30 million AI coding agent actions — here’s what it caught (The New Stack) https://thenewstack.io/deepmind-security-oversight-agent/
+• AI &amp; Engineering Leadership Trends: AI speed is burning out engineering teams (LeadDev) https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Anthropic Ships Claude 5.6 Models:</strong> Opus 5.6 and Sonnet 5.6 launch at unchanged pricing with Opus scoring 65 on the Artificial Analysis Intelligence Index, while sensitive bio, cyber, and pretraining prompts still route to older models.</li>
+  <li><strong>OpenAI Voyager &amp; GPT-6.2 Cyber:</strong> GPT-Ada is credited in two physics preprints for simplifying an M-theory accelerating-universe model, while GPT-6.2 Cyber outscores Gemini Titanium on source-free Chrome exploit discovery and patching.</li>
+  <li><strong>Encrypted Inference &amp; Agentic OS Funding:</strong> OpenRouter adds :tee hardware-isolated inference so providers cannot read prompts, while Earendil raises $25 million for Pi Roam, an open-source multi-user agentic OS with scoped permissions.</li>
+  <li><strong>Guardrails &amp; Agent Governance:</strong> Anthropic&#x27;s updated constitution adopts role-based safety rules, while Google reports a 75 percent drop in successful adversarial attacks across 30 million coding agent actions alongside rising engineer burnout noted by LeadDev.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Google monitored 30 million AI coding agent actions — here’s what it caught (The New Stack) <a href="https://thenewstack.io/deepmind-security-oversight-agent/">https://thenewstack.io/deepmind-security-oversight-agent/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: AI speed is burning out engineering teams (LeadDev) <a href="https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams">https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Anthropic Ships Claude 5.6 Models: Opus 5.6 and Sonnet 5.6 launch at unchanged pricing with Opus scoring 65 on the Artificial Analysis Intelligence Index, while sensitive bio, cyber, and pretraining prompts still route to older models.
+• OpenAI Voyager &amp; GPT-6.2 Cyber: GPT-Ada is credited in two physics preprints for simplifying an M-theory accelerating-universe model, while GPT-6.2 Cyber outscores Gemini Titanium on source-free Chrome exploit discovery and patching.
+• Encrypted Inference &amp; Agentic OS Funding: OpenRouter adds :tee hardware-isolated inference so providers cannot read prompts, while Earendil raises $25 million for Pi Roam, an open-source multi-user agentic OS with scoped permissions.
+• Guardrails &amp; Agent Governance: Anthropic&#x27;s updated constitution adopts role-based safety rules, while Google reports a 75 percent drop in successful adversarial attacks across 30 million coding agent actions alongside rising engineer burnout noted by LeadDev.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: Google monitored 30 million AI coding agent actions — here’s what it caught (The New Stack) https://thenewstack.io/deepmind-security-oversight-agent/
+• AI &amp; Engineering Leadership Trends: AI speed is burning out engineering teams (LeadDev) https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261223_tldr_3.mp3" length="2712694" type="audio/mpeg"/>
+      <guid isPermaLink="false">683e7dcd2fe54c7da0aa3c630d8e3762</guid>
+      <itunes:duration>170</itunes:duration>
+    </item>
   </channel>
 </rss>
