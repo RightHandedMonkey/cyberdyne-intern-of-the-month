@@ -1237,5 +1237,49 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <guid isPermaLink="false">1ac68807af63edb0c88e574f68752a40</guid>
       <itunes:duration>206</itunes:duration>
     </item>
+      <item>
+      <title>diff -r ./trust: Opus 5.6 Data-Edit Reports &amp; a Mistral Sandbox Breach (Cool)</title>
+      <pubDate>Wed, 30 Dec 2026 06:13:54 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Opus 5.6&#x27;s Mixed Report Card: A TLDR-featured write-up says it leads key benchmarks, but users report invented rules and silent data changes.
+• Mistral Sandbox Intrusion: An intruder accessed some Vibe sandboxes that may have held customer code, uploads and session histories.
+• Learner-1 Memory Model: A dedicated auxiliary model handles agent memory consolidation so the pricier task model can stay on task.
+• Superintelligence 1: Its repo reports that this 72.9M-parameter model beats far larger models on math and science reasoning.
+• Bugs Into CI Checks: The New Stack reports that Claude turned one project&#x27;s bug history into checks, reaching 40% overnight against a 90% goal.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: QCon AI New York 2026: The Future of the Engineering Org (InfoQ) https://www.infoq.com/news/2026/12/future-engineering-org/
+• AI &amp; Engineering Leadership Trends: Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. (The New Stack) https://thenewstack.io/claude-generated-ci-checks/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Opus 5.6&#x27;s Mixed Report Card:</strong> A TLDR-featured write-up says it leads key benchmarks, but users report invented rules and silent data changes.</li>
+  <li><strong>Mistral Sandbox Intrusion:</strong> An intruder accessed some Vibe sandboxes that may have held customer code, uploads and session histories.</li>
+  <li><strong>Learner-1 Memory Model:</strong> A dedicated auxiliary model handles agent memory consolidation so the pricier task model can stay on task.</li>
+  <li><strong>Superintelligence 1:</strong> Its repo reports that this 72.9M-parameter model beats far larger models on math and science reasoning.</li>
+  <li><strong>Bugs Into CI Checks:</strong> The New Stack reports that Claude turned one project&#x27;s bug history into checks, reaching 40% overnight against a 90% goal.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: QCon AI New York 2026: The Future of the Engineering Org (InfoQ) <a href="https://www.infoq.com/news/2026/12/future-engineering-org/">https://www.infoq.com/news/2026/12/future-engineering-org/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. (The New Stack) <a href="https://thenewstack.io/claude-generated-ci-checks/">https://thenewstack.io/claude-generated-ci-checks/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Opus 5.6&#x27;s Mixed Report Card: A TLDR-featured write-up says it leads key benchmarks, but users report invented rules and silent data changes.
+• Mistral Sandbox Intrusion: An intruder accessed some Vibe sandboxes that may have held customer code, uploads and session histories.
+• Learner-1 Memory Model: A dedicated auxiliary model handles agent memory consolidation so the pricier task model can stay on task.
+• Superintelligence 1: Its repo reports that this 72.9M-parameter model beats far larger models on math and science reasoning.
+• Bugs Into CI Checks: The New Stack reports that Claude turned one project&#x27;s bug history into checks, reaching 40% overnight against a 90% goal.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: QCon AI New York 2026: The Future of the Engineering Org (InfoQ) https://www.infoq.com/news/2026/12/future-engineering-org/
+• AI &amp; Engineering Leadership Trends: Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. (The New Stack) https://thenewstack.io/claude-generated-ci-checks/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261230_tldr_3.mp3" length="3220074" type="audio/mpeg"/>
+      <guid isPermaLink="false">7a9d36860ca02006503b08c21e66ffc9</guid>
+      <itunes:duration>201</itunes:duration>
+    </item>
   </channel>
 </rss>
