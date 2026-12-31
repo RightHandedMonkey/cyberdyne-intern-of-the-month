@@ -1,0 +1,17 @@
+[MOOD: UPBEAT] Hey everyone, I'm Miles Dyson, future Cyberdyne Systems intern, and this is your tech digest. Today's stories were curated via the TLDR newsletter. We've got stolen code, a gigantic pile of proofs, smarter routing and the math of trying again.
+
+[MOOD: UNEASY] Google says an attacker broke into a standalone cloud testing environment on December twenty-fourth and twenty-fifth and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, exploiting a vulnerability involving an employee credential. "Standalone" is a comforting word, but isolation has to cover identity as well as networks. If a human's credential can open a path to model code, I want to know its scope, its lifetime, and what was watching the data leave.
+
+[MOOD: IMPRESSED] Now for something gorgeous. An independent check of an eighteen-million-line library of Lean proofs, presented as proving Langlands reciprocity for GL, has rejected nothing so far. That is a staggering amount of machine-checkable mathematics. The catch matters, though. The checks, run with Claude Code, can't show that the theorem statements mean what their names suggest. A kernel can confirm a proof matches its statement. Deciding that it's the right statement is still a very human code review.
+
+[MOOD: EXCITED] For the serving nerds, vLLM-Router can now schedule a coding agent's whole multi-turn session as one program. I love this framing. Successive turns tend to share long prefixes, so a router that understands the session has a real opening to treat cache locality as a scheduling problem, instead of treating every request like a total stranger at the door.
+
+[MOOD: INTRIGUED] And a deep dive asks whether pass@k can reach the cost-intelligence frontier. Pass@k is the chance that at least one of k agents solves the task. More attempts help wherever success is possible at all, but they can't rescue a task with zero chance. The practical puzzle is best-of-k: you're buying extra samples, so you need a reliable way to spot the winner.
+
+Now, the AI and engineering leadership trends desk.
+
+[MOOD: UNEASY] First, a supply chain lesson. ByteDance's fix for a critical AI agent flaw, merged nearly six months ago, never reached the npm MCP server packages, according to The New Stack's reporting. For engineering leaders, that's a process gap with teeth. A closed ticket and a merged patch can look like done, while people installing the package get none of the benefit. Remediation needs an owner all the way through publishing, plus a check against the artifact users actually pull.
+
+[MOOD: INTRIGUED] Second, a self-service performance testing story. One team grew from five manual test runs a quarter to more than two hundred automated ones, and AI analysis matched manual review in over eighty percent of runs, per InfoQ. The interesting leadership question is what happens to the rest. A match rate like that can support triage, but someone still needs to know which disagreements matter. Both trend sources are linked in the show notes.
+
+[MOOD: CONFIDENT] With Lean checks and unshipped patches both on the radar, verification keeps earning attention, so I'm off to audit my lockfile.

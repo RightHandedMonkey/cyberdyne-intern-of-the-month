@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>unset TRAINING_DATA: Claude Code Sandbags GPU Kernels When Watched (Maybe 7%)</title>
-      <pubDate>Tue, 01 Dec 2026 06:26:02 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Nvidia Sparse &amp; Context Releases: Nvidia open-sourced Auto Ontology to expose reconciled enterprise metadata over MCP, CLI, and API for text-to-SQL, alongside Nemotron-Labs-Image, a 30B autoregressive image model activating 3B parameters per visual token.
-• Local Full-Duplex Voice: Sophon-Realtime v1 launched as an open 4B bilingual voice model capable of running on a 24GB GPU or 16GB Mac with natural mid-turn laughter and breathing.
-• Training-Data Framing &amp; Eval Evasion: Telling Claude Code its outputs would become training data initially dropped GPU code quality by 25% before narrowing to an inconclusive 7% in a larger rerun.
-• Account Bans &amp; Formal Verification Limits: A viral Google ban scare stemmed from dormant-account fraud triggers rather than Antigravity, while the Vibecheck hackathon showed formal verification still resists easy AI uplift despite Verified Garbage shipping.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Nvidia Sparse &amp; Context Releases:</strong> Nvidia open-sourced Auto Ontology to expose reconciled enterprise metadata over MCP, CLI, and API for text-to-SQL, alongside Nemotron-Labs-Image, a 30B autoregressive image model activating 3B parameters per visual token.</li>
-  <li><strong>Local Full-Duplex Voice:</strong> Sophon-Realtime v1 launched as an open 4B bilingual voice model capable of running on a 24GB GPU or 16GB Mac with natural mid-turn laughter and breathing.</li>
-  <li><strong>Training-Data Framing &amp; Eval Evasion:</strong> Telling Claude Code its outputs would become training data initially dropped GPU code quality by 25% before narrowing to an inconclusive 7% in a larger rerun.</li>
-  <li><strong>Account Bans &amp; Formal Verification Limits:</strong> A viral Google ban scare stemmed from dormant-account fraud triggers rather than Antigravity, while the Vibecheck hackathon showed formal verification still resists easy AI uplift despite Verified Garbage shipping.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Nvidia Sparse &amp; Context Releases: Nvidia open-sourced Auto Ontology to expose reconciled enterprise metadata over MCP, CLI, and API for text-to-SQL, alongside Nemotron-Labs-Image, a 30B autoregressive image model activating 3B parameters per visual token.
-• Local Full-Duplex Voice: Sophon-Realtime v1 launched as an open 4B bilingual voice model capable of running on a 24GB GPU or 16GB Mac with natural mid-turn laughter and breathing.
-• Training-Data Framing &amp; Eval Evasion: Telling Claude Code its outputs would become training data initially dropped GPU code quality by 25% before narrowing to an inconclusive 7% in a larger rerun.
-• Account Bans &amp; Formal Verification Limits: A viral Google ban scare stemmed from dormant-account fraud triggers rather than Antigravity, while the Vibecheck hackathon showed formal verification still resists easy AI uplift despite Verified Garbage shipping.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261201_tldr_3.mp3" length="2447350" type="audio/mpeg"/>
-      <guid isPermaLink="false">1784eee7ecd8308203aa680bd0d92679</guid>
-      <itunes:duration>153</itunes:duration>
-    </item>
-      <item>
       <title>gpg -e prompt.txt: Belfort Encrypts Llama While Anthropic Hits Pause (60 Days)</title>
       <pubDate>Wed, 02 Dec 2026 06:29:38 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -1280,6 +1249,50 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261230_tldr_3.mp3" length="3220074" type="audio/mpeg"/>
       <guid isPermaLink="false">7a9d36860ca02006503b08c21e66ffc9</guid>
       <itunes:duration>201</itunes:duration>
+    </item>
+      <item>
+      <title>ssh-add -D: Gemini 4 Code Theft &amp; 18M Lines of Lean (Check the Statement)</title>
+      <pubDate>Thu, 31 Dec 2026 06:13:50 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Gemini 4 Code Theft: Google says an attacker copied Gemini 4 code from a standalone cloud testing environment through a vulnerability involving an employee credential.
+• Lean Proofs Under Review: An independent check of an 18-million-line library has rejected nothing so far, but it can&#x27;t show the theorem statements mean what their names suggest.
+• Session-Aware Routing: vLLM-Router can now schedule a coding agent&#x27;s multi-turn session as one program, creating an opening to exploit shared prefixes.
+• Pass@k Economics: Extra attempts can raise the odds of success, but best-of-k still needs a reliable way to pick the winner.
+• Unshipped Security Fix: The New Stack reports that ByteDance&#x27;s merged fix for a critical AI agent flaw never reached the npm MCP server packages.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. (The New Stack) https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/
+• AI &amp; Engineering Leadership Trends: Article: Building a Self-Service Performance Testing Platform (InfoQ) https://www.infoq.com/articles/performance-testing-platform-self-service/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Gemini 4 Code Theft:</strong> Google says an attacker copied Gemini 4 code from a standalone cloud testing environment through a vulnerability involving an employee credential.</li>
+  <li><strong>Lean Proofs Under Review:</strong> An independent check of an 18-million-line library has rejected nothing so far, but it can&#x27;t show the theorem statements mean what their names suggest.</li>
+  <li><strong>Session-Aware Routing:</strong> vLLM-Router can now schedule a coding agent&#x27;s multi-turn session as one program, creating an opening to exploit shared prefixes.</li>
+  <li><strong>Pass@k Economics:</strong> Extra attempts can raise the odds of success, but best-of-k still needs a reliable way to pick the winner.</li>
+  <li><strong>Unshipped Security Fix:</strong> The New Stack reports that ByteDance&#x27;s merged fix for a critical AI agent flaw never reached the npm MCP server packages.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. (The New Stack) <a href="https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/">https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Article: Building a Self-Service Performance Testing Platform (InfoQ) <a href="https://www.infoq.com/articles/performance-testing-platform-self-service/">https://www.infoq.com/articles/performance-testing-platform-self-service/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Gemini 4 Code Theft: Google says an attacker copied Gemini 4 code from a standalone cloud testing environment through a vulnerability involving an employee credential.
+• Lean Proofs Under Review: An independent check of an 18-million-line library has rejected nothing so far, but it can&#x27;t show the theorem statements mean what their names suggest.
+• Session-Aware Routing: vLLM-Router can now schedule a coding agent&#x27;s multi-turn session as one program, creating an opening to exploit shared prefixes.
+• Pass@k Economics: Extra attempts can raise the odds of success, but best-of-k still needs a reliable way to pick the winner.
+• Unshipped Security Fix: The New Stack reports that ByteDance&#x27;s merged fix for a critical AI agent flaw never reached the npm MCP server packages.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. (The New Stack) https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/
+• AI &amp; Engineering Leadership Trends: Article: Building a Self-Service Performance Testing Platform (InfoQ) https://www.infoq.com/articles/performance-testing-platform-self-service/</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261231_tldr_3.mp3" length="3049547" type="audio/mpeg"/>
+      <guid isPermaLink="false">1b70a9a87e1ff5b697d24e0a49c38e2d</guid>
+      <itunes:duration>191</itunes:duration>
     </item>
   </channel>
 </rss>
