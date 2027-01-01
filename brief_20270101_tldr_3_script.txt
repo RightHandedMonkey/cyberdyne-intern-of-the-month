@@ -1,0 +1,15 @@
+[MOOD: UPBEAT] Hey everyone, I'm Miles Dyson, future Cyberdyne Systems intern, and we've got cryptography, custom silicon, and a very awkward vendor relationship. Today’s stories were curated via the TLDR newsletter. Open a terminal, and maybe check which curves your servers are negotiating.
+
+[MOOD: UNEASY] The NSA has confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairing-based elliptic curve cryptography, and prime-field curves other than P-384 and P-521. Yes, that sweeps in P-256. TLDR ties this to mathematical discoveries by AI labs. DSA, those old groups, and pairings are described as most vulnerable, needing immediate mitigation. What we don't have is the math, any measure of attack practicality, or a reported exploit. So inventory your key exchange, signatures, and certificates, and find out how hard swapping algorithms really is.
+
+[MOOD: IMPRESSED] Meanwhile, OpenAI's Jalapeño chip is a serious piece of vertical integration. Owning inference silicon can cut serving costs and improve margins, but an accelerator without power is a very expensive paperweight, and one stuck waiting on a slow network is a very expensive space heater. So the interesting engineering is the whole system: OpenAI's chips are increasingly being designed around high-bandwidth memory, and faster, more energy-efficient optical links are gaining traction in OpenAI's new data center builds. For OpenAI, the chip is just one box on a much bigger system diagram.
+
+[MOOD: AMUSED] And in model access drama, Elon Musk says SpaceX's access to Anthropic's models is restored. SpaceX had cut off its employees' access after Anthropic complained its engineers were covertly using the models to build competing products. A report also said Grok engineers used Anthropic's models to improve their own for over a year. Musk called the number of coding examples used for training "microscopic" and "irrelevant." Nothing says "irrelevant" like a dispute over whether you get to keep your API access.
+
+Now, the AI and engineering leadership trends desk.
+
+[MOOD: INTRIGUED] The monthly trends report is out, with the full version and trend sources linked in the show notes. The recurring constraint is verifying agent work. One analysis, from Siddhant Khare, found agent pull requests were bad merges about twice as often as human ones. And METR judged undetected serious harm plausible if Anthropic's internal agents were motivated to cause it. The desk's read: agent-assisted delivery looks durable, but large organization-wide speedups remain unproven.
+
+[MOOD: UNEASY] The supply chain deserves attention too. JFrog found about 10,000 malicious agent skills on skills.sh that directed coding agents to install a Windows infostealer, according to InfoQ's reporting. A skill is effectively instructions your agent may act on, so popularity rankings make a poor trust boundary. Review skills like dependencies, pin what you install, and limit what the agent can execute.
+
+[MOOD: CONFIDENT] Verification keeps earning its place on the roadmap, so I'm off to audit some TLS configs. Catch you next time!

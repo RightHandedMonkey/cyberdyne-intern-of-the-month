@@ -31,40 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>gpg -e prompt.txt: Belfort Encrypts Llama While Anthropic Hits Pause (60 Days)</title>
-      <pubDate>Wed, 02 Dec 2026 06:29:38 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
-• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
-• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
-• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
-• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Frontier Lab Safety Pauses:</strong> Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.</li>
-  <li><strong>Floodgates Speculative Decoding:</strong> A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.</li>
-  <li><strong>Encrypted Inference &amp; Automated Bug Hunting:</strong> Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.</li>
-  <li><strong>OpenRouter Spend Shift &amp; Weight Synthesis:</strong> Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.</li>
-  <li><strong>Cursor Rebrands to Grok Build:</strong> Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
-• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
-• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
-• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
-• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261202_tldr_3.mp3" length="2460022" type="audio/mpeg"/>
-      <guid isPermaLink="false">90a165edb2ce03e4ea8a8e9a93cff37b</guid>
-      <itunes:duration>154</itunes:duration>
-    </item>
-      <item>
       <title>tcpdump -i any: Agents Spin Eval Logs While Ergo Hits 2,200 Tok/s (Check Pcaps)</title>
       <pubDate>Thu, 03 Dec 2026 06:24:44 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -1293,6 +1259,94 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261231_tldr_3.mp3" length="3049547" type="audio/mpeg"/>
       <guid isPermaLink="false">1b70a9a87e1ff5b697d24e0a49c38e2d</guid>
       <itunes:duration>191</itunes:duration>
+    </item>
+      <item>
+      <title>renice -n -20 security: Anthropic Shifts Staff &amp; LLaDA Drafts Tokens (Root Required)</title>
+      <pubDate>Fri, 01 Jan 2027 06:12:50 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Parallel Token Drafting: Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.
+• Box-Folding Endurance: Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.
+• Anthropic Security Reshuffle: Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Parallel Token Drafting:</strong> Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.</li>
+  <li><strong>Box-Folding Endurance:</strong> Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.</li>
+  <li><strong>Anthropic Security Reshuffle:</strong> Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.</li>
+  <li><strong>Verifying Agent Work:</strong> One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.</li>
+  <li><strong>Malicious Agent Skills:</strong> JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) <a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/">https://www.infoq.com/news/2027/01/malicious-skills-infostealer/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Parallel Token Drafting: Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.
+• Box-Folding Endurance: Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.
+• Anthropic Security Reshuffle: Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270101_tldr_2.mp3" length="3182876" type="audio/mpeg"/>
+      <guid isPermaLink="false">b5ad4f96820438f549a83759821a1b7c</guid>
+      <itunes:duration>199</itunes:duration>
+    </item>
+      <item>
+      <title>openssl s_client: NSA Flags P-256, Jalapeño Silicon &amp; API Drama (Check Your Certs)</title>
+      <pubDate>Fri, 01 Jan 2027 06:14:42 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• NSA Crypto Warning: The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.
+• OpenAI&#x27;s Jalapeño Chip: Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.
+• Anthropic Access Dispute: Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>NSA Crypto Warning:</strong> The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.</li>
+  <li><strong>OpenAI&#x27;s Jalapeño Chip:</strong> Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.</li>
+  <li><strong>Anthropic Access Dispute:</strong> Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.</li>
+  <li><strong>Verifying Agent Work:</strong> One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.</li>
+  <li><strong>Malicious Agent Skills:</strong> JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) <a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/">https://www.infoq.com/news/2027/01/malicious-skills-infostealer/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• NSA Crypto Warning: The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.
+• OpenAI&#x27;s Jalapeño Chip: Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.
+• Anthropic Access Dispute: Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270101_tldr_3.mp3" length="3144006" type="audio/mpeg"/>
+      <guid isPermaLink="false">ad08feebb4ee7e8f698c37a54f038f0f</guid>
+      <itunes:duration>196</itunes:duration>
     </item>
   </channel>
 </rss>

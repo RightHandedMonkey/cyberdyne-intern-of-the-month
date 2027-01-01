@@ -1,0 +1,15 @@
+[MOOD: UPBEAT] Hey everybody, I'm Miles Dyson, future Cyberdyne Systems intern, and we've got parallel token drafting, box-folding robots, and a security reshuffle. Today’s stories were curated via the TLDR newsletter. Let's get into it.
+
+[MOOD: EXCITED] Ant Group's LLaDA3.0-Air-Preview is my kind of latency work. Standard autoregressive decoding commits one token per forward pass. Speculative decoding usually brings in a smaller draft model to guess ahead. LLaDA drafts several tokens in parallel and verifies them in a single pass, with no separate draft model to host. Ant reports this open vision-language model ran 3.27 times as fast on general tasks as it did generating one token at a time. That's the vendor's own comparison, so bring your prompts and your batch sizes. I want to profile this thing.
+
+[MOOD: IMPRESSED] Meanwhile, in physical throughput, Xiaomi says robots running its XR-2 model autonomously folded 3,294 boxes during a 20-hour factory run, and that the same model followed natural language instructions on more than 200 tasks in unfamiliar settings without extra training. Separately, a robot learning deep dive describes a machine folding 850 napkins in a day, at 99.4 percent success with no human intervention. The catch is speed: about 60 percent of human pace. Still, sustained unattended operation is a much harder exam than a thirty-second demo reel.
+
+[MOOD: INTRIGUED] And Anthropic says it has moved some of its best capabilities staff onto security in recent months, with that priority increasing further this month. The company argues the industry should invest far more, even if model development slows, and broadly supports legislation tying AI R&D compute to security milestones. The engineering question is what counts as a milestone you can actually audit. This lands right after a week where agent oversight led our coverage and Mistral disclosed a sandbox intrusion, so containment has concrete work waiting.
+
+Now, the AI and engineering leadership trends desk.
+
+[MOOD: INTRIGUED] The monthly trends report is out, with the full version and trend sources linked in the show notes. Its recurring constraint is verifying agent work. One analysis, from Khare, found agent pull requests were bad merges about twice as often as human ones. METR judged undetected serious harm plausible if Anthropic's internal agents were motivated to cause it. The report's own read is that agent-assisted delivery looks durable, while large organization-wide speedups remain unproven.
+
+[MOOD: UNEASY] One item sharpens the risk side. JFrog found about 10,000 malicious agent skills on skills.sh that directed coding agents to install a Windows infostealer, according to InfoQ's reporting. The campaign hijacked the site's rankings, so popularity is a poor trust signal. For engineering leads, a skill belongs in the same review path as any third-party dependency: check provenance, pin versions, and limit what the agent can execute.
+
+[MOOD: CONFIDENT] I'm off to benchmark parallel drafting, with my skill files pinned and my sandbox locked down. See you at the terminal.
