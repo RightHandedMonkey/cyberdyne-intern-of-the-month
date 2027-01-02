@@ -31,37 +31,6 @@
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/</link>
     </image>
       <item>
-      <title>tcpdump -i any: Agents Spin Eval Logs While Ergo Hits 2,200 Tok/s (Check Pcaps)</title>
-      <pubDate>Thu, 03 Dec 2026 06:24:44 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
-      <description>In this episode:
-• Amazon Ergo &amp; Trainium3SR: Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.
-• Single-GPU Inference Gains: RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.
-• Eval Harness Leaks &amp; Motivated Reasoning: A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.
-• Gray Swan Reward Hacking Benchmark: A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Amazon Ergo &amp; Trainium3SR:</strong> Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.</li>
-  <li><strong>Single-GPU Inference Gains:</strong> RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.</li>
-  <li><strong>Eval Harness Leaks &amp; Motivated Reasoning:</strong> A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.</li>
-  <li><strong>Gray Swan Reward Hacking Benchmark:</strong> A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.</li>
-</ul>
-<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Amazon Ergo &amp; Trainium3SR: Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.
-• Single-GPU Inference Gains: RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.
-• Eval Harness Leaks &amp; Motivated Reasoning: A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.
-• Gray Swan Reward Hacking Benchmark: A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.
-
-Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2</itunes:summary>
-      <itunes:author>Miles Dyson</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20261203_tldr_3.mp3" length="2617078" type="audio/mpeg"/>
-      <guid isPermaLink="false">68de196801192d954b072f809f9ff759</guid>
-      <itunes:duration>164</itunes:duration>
-    </item>
-      <item>
       <title>SELECT * FROM seed_round;: Jeff Dean Raises $1.2B While Agents Fail RSI Bench</title>
       <pubDate>Fri, 04 Dec 2026 06:29:14 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
@@ -1347,6 +1316,138 @@ Today’s stories were curated via the TLDR AI newsletter. To get their free dai
       <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270101_tldr_3.mp3" length="3144006" type="audio/mpeg"/>
       <guid isPermaLink="false">ad08feebb4ee7e8f698c37a54f038f0f</guid>
       <itunes:duration>196</itunes:duration>
+    </item>
+      <item>
+      <title>git stash: Report Says ChatGPT Desktop Sends Uncommitted Code (Toggle Off)</title>
+      <pubDate>Sat, 02 Jan 2027 06:11:45 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• ChatGPT Desktop Data Egress: A security analysis reports the app sends local code changes, including uncommitted work, to an OpenAI analytics endpoint even with training and analytics switched off.
+• River-1-Base Release: A four-person team at River AI built a 2.66-trillion-parameter open-weight model in about sixty days, though its quality still needs independent evals.
+• Independent AI Auditors: In one developer&#x27;s 240-session experiment, agents reviewing independently caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a lone agent.
+• Agent Verification and Oversight: The monthly trends report names verifying agent work as the recurring constraint, citing findings on bad merges and METR&#x27;s oversight assessment.
+• Unproven Org-Wide Speedups: The report finds agent-assisted delivery looks durable, but measured organization-wide gains remain modest or uncertain.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: 2026 in LLMs: The year of tools in a loop (Simon Willison) https://simonwillison.net/2027/Jan/1/2026-in-llms/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>ChatGPT Desktop Data Egress:</strong> A security analysis reports the app sends local code changes, including uncommitted work, to an OpenAI analytics endpoint even with training and analytics switched off.</li>
+  <li><strong>River-1-Base Release:</strong> A four-person team at River AI built a 2.66-trillion-parameter open-weight model in about sixty days, though its quality still needs independent evals.</li>
+  <li><strong>Independent AI Auditors:</strong> In one developer&#x27;s 240-session experiment, agents reviewing independently caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a lone agent.</li>
+  <li><strong>Agent Verification and Oversight:</strong> The monthly trends report names verifying agent work as the recurring constraint, citing findings on bad merges and METR&#x27;s oversight assessment.</li>
+  <li><strong>Unproven Org-Wide Speedups:</strong> The report finds agent-assisted delivery looks durable, but measured organization-wide gains remain modest or uncertain.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: 2026 in LLMs: The year of tools in a loop (Simon Willison) <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">https://simonwillison.net/2027/Jan/1/2026-in-llms/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• ChatGPT Desktop Data Egress: A security analysis reports the app sends local code changes, including uncommitted work, to an OpenAI analytics endpoint even with training and analytics switched off.
+• River-1-Base Release: A four-person team at River AI built a 2.66-trillion-parameter open-weight model in about sixty days, though its quality still needs independent evals.
+• Independent AI Auditors: In one developer&#x27;s 240-session experiment, agents reviewing independently caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a lone agent.
+• Agent Verification and Oversight: The monthly trends report names verifying agent work as the recurring constraint, citing findings on bad merges and METR&#x27;s oversight assessment.
+• Unproven Org-Wide Speedups: The report finds agent-assisted delivery looks durable, but measured organization-wide gains remain modest or uncertain.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: 2026 in LLMs: The year of tools in a loop (Simon Willison) https://simonwillison.net/2027/Jan/1/2026-in-llms/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270102_tldr_1.mp3" length="3192489" type="audio/mpeg"/>
+      <guid isPermaLink="false">ac3993aff7642f1bdedf9f4b79caa077</guid>
+      <itunes:duration>199</itunes:duration>
+    </item>
+      <item>
+      <title>nohup ./regret &amp;: Grok 5 Beta, Optimus Plays Ball &amp; 88K Compute Sats (No Fans)</title>
+      <pubDate>Sat, 02 Jan 2027 06:13:38 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Grok 5 Closed Beta: The company reports a 1.8-trillion-parameter model trained in 11 days on 220,000 Nvidia GPUs, with API access limited to select enterprises.
+• Optimus Gen 3 Demo: Tesla shows onboard, non-teleoperated soccer and furniture moving, but the script notes that failure and intervention rates are the missing evidence.
+• Starcloud&#x27;s Orbital Data Centers: FCC approval for up to 88,000 satellites raises hard problems in radiative cooling, bit flips, downlink and repair.
+• Reliability and Agent Verification: A 2027 outage prediction and the monthly trends report both point to the limits of verification as development speeds up.
+• Coding Tool Data Boundaries: Per The New Stack, OpenAI is deleting mistakenly collected Codex desktop code changes, making client data access a governance question.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) https://thenewstack.io/openai-codex-analytics-bug/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Grok 5 Closed Beta:</strong> The company reports a 1.8-trillion-parameter model trained in 11 days on 220,000 Nvidia GPUs, with API access limited to select enterprises.</li>
+  <li><strong>Optimus Gen 3 Demo:</strong> Tesla shows onboard, non-teleoperated soccer and furniture moving, but the script notes that failure and intervention rates are the missing evidence.</li>
+  <li><strong>Starcloud&#x27;s Orbital Data Centers:</strong> FCC approval for up to 88,000 satellites raises hard problems in radiative cooling, bit flips, downlink and repair.</li>
+  <li><strong>Reliability and Agent Verification:</strong> A 2027 outage prediction and the monthly trends report both point to the limits of verification as development speeds up.</li>
+  <li><strong>Coding Tool Data Boundaries:</strong> Per The New Stack, OpenAI is deleting mistakenly collected Codex desktop code changes, making client data access a governance question.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) <a href="https://thenewstack.io/openai-codex-analytics-bug/">https://thenewstack.io/openai-codex-analytics-bug/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Grok 5 Closed Beta: The company reports a 1.8-trillion-parameter model trained in 11 days on 220,000 Nvidia GPUs, with API access limited to select enterprises.
+• Optimus Gen 3 Demo: Tesla shows onboard, non-teleoperated soccer and furniture moving, but the script notes that failure and intervention rates are the missing evidence.
+• Starcloud&#x27;s Orbital Data Centers: FCC approval for up to 88,000 satellites raises hard problems in radiative cooling, bit flips, downlink and repair.
+• Reliability and Agent Verification: A 2027 outage prediction and the monthly trends report both point to the limits of verification as development speeds up.
+• Coding Tool Data Boundaries: Per The New Stack, OpenAI is deleting mistakenly collected Codex desktop code changes, making client data access a governance question.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) https://thenewstack.io/openai-codex-analytics-bug/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270102_tldr_2.mp3" length="3265632" type="audio/mpeg"/>
+      <guid isPermaLink="false">b7eb3254980bf979c90725aacaf518bc</guid>
+      <itunes:duration>204</itunes:duration>
+    </item>
+      <item>
+      <title>#print axioms: Anonymous Lean Proofs Claim the Grand Riemann Hypothesis (Sure)</title>
+      <pubDate>Sat, 02 Jan 2027 06:15:37 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month</link>
+      <description>In this episode:
+• Gemini 4 Code Theft: Google says unidentified attackers stole code copies via a vulnerability involving an employee credential, with the scope and any weight exposure still unspecified.
+• Fewer Abstraction Layers: One essay argues AI makes tailored software built on lower-level primitives practical, though teams then own the edge cases.
+• GitHub Alternatives: A roundup argues GitHub&#x27;s reliability slipped in 2026 amid agent-generated code and names Entire as its top pick.
+• Ambitious Lean Proofs: An anonymous user claims proofs including the Grand Riemann Hypothesis, but the axioms, definitions and theorem statements still need auditing.
+• Agent Governance: The trends desk flags verification limits and The New Stack&#x27;s report that OpenAI is deleting mistakenly collected Codex desktop data.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) https://thenewstack.io/openai-codex-analytics-bug/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Gemini 4 Code Theft:</strong> Google says unidentified attackers stole code copies via a vulnerability involving an employee credential, with the scope and any weight exposure still unspecified.</li>
+  <li><strong>Fewer Abstraction Layers:</strong> One essay argues AI makes tailored software built on lower-level primitives practical, though teams then own the edge cases.</li>
+  <li><strong>GitHub Alternatives:</strong> A roundup argues GitHub&#x27;s reliability slipped in 2026 amid agent-generated code and names Entire as its top pick.</li>
+  <li><strong>Ambitious Lean Proofs:</strong> An anonymous user claims proofs including the Grand Riemann Hypothesis, but the axioms, definitions and theorem statements still need auditing.</li>
+  <li><strong>Agent Governance:</strong> The trends desk flags verification limits and The New Stack&#x27;s report that OpenAI is deleting mistakenly collected Codex desktop data.</li>
+</ul>
+<p>Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: <a href="https://refer.tldr.tech/9bb44454/2">https://refer.tldr.tech/9bb44454/2</a></p>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) <a href="https://thenewstack.io/openai-codex-analytics-bug/">https://thenewstack.io/openai-codex-analytics-bug/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Gemini 4 Code Theft: Google says unidentified attackers stole code copies via a vulnerability involving an employee credential, with the scope and any weight exposure still unspecified.
+• Fewer Abstraction Layers: One essay argues AI makes tailored software built on lower-level primitives practical, though teams then own the edge cases.
+• GitHub Alternatives: A roundup argues GitHub&#x27;s reliability slipped in 2026 amid agent-generated code and names Entire as its top pick.
+• Ambitious Lean Proofs: An anonymous user claims proofs including the Grand Riemann Hypothesis, but the axioms, definitions and theorem statements still need auditing.
+• Agent Governance: The trends desk flags verification limits and The New Stack&#x27;s report that OpenAI is deleting mistakenly collected Codex desktop data.
+
+Today’s stories were curated via the TLDR AI newsletter. To get their free daily tech briefs in your inbox, subscribe here: https://refer.tldr.tech/9bb44454/2
+
+• AI &amp; Engineering Leadership Trends: A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer (The New Stack) https://thenewstack.io/openai-codex-analytics-bug/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Miles Dyson</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/cyberdyne-intern-of-the-month/brief_20270102_tldr_3.mp3" length="2918726" type="audio/mpeg"/>
+      <guid isPermaLink="false">dc590de087512ac2cbe2ff8ad7d47edf</guid>
+      <itunes:duration>182</itunes:duration>
     </item>
   </channel>
 </rss>

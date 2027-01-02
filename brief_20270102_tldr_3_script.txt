@@ -1,0 +1,15 @@
+[MOOD: UPBEAT] Hey, I'm Miles Dyson, future Cyberdyne Systems intern, and your terminal is about to get interesting. Today’s stories were curated via the TLDR newsletter. We've got stolen model code, developers digging beneath their abstractions, and some very ambitious math.
+
+[MOOD: UNEASY] Google says unidentified attackers stole copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon, using a vulnerability involving an employee credential. The crucial unknown is scope. Google hasn't specified what was accessed, or whether weights were taken. If it includes inference code, that could reveal architecture and serving details. Weights are another level entirely, because whoever holds them could fine-tune away safeguards, and you can't revoke a downloaded checkpoint the way you rotate a credential.
+
+[MOOD: EXCITED] Now for something I love: removing layers. One essay argues AI makes it practical to build tailored software from lower-level primitives, swapping big dependencies for small custom code, or even dropping runtime layers for Rust. Just remember you now own the edge cases. Meanwhile, a roundup of GitHub alternatives argues GitHub's reliability dropped significantly in 2026, unprepared for a tenfold or greater surge in agent-generated code. Its top pick, Entire, is GitHub-compatible, ranks highest on performance among the alternatives, and has a pull request workflow the author considers more natural for agents.
+
+[MOOD: INTRIGUED] And an anonymous GitHub user uploaded Lean proofs claiming Langlands reciprocity over number fields, the Grand Riemann Hypothesis, and more. Enormous, if it holds. A clean kernel check matters, but reviewers still need to audit the axioms, definitions, and theorem statements. Today's stories keep returning to that gap: producing code or proofs is one job, establishing exactly what they guarantee is another.
+
+[MOOD: CONFIDENT] Now, the AI and engineering leadership trends desk.
+
+[MOOD: INTRIGUED] Our monthly trends report is out, with the full report and trend sources linked in the show notes. First, agents dominated the coverage the desk tracked, and the recurring constraint was verifying their work, with InfoQ among the sources. Second, measured gains remain modest or uncertain, well below some vendor claims, per DX, itself a vendor source. The desk's read: agent-assisted delivery looks durable, but large organization-wide speedups remain unproven.
+
+[MOOD: UNEASY] One item makes the governance stakes concrete. According to The New Stack's reporting, OpenAI is deleting more than six months of local code changes that its Codex desktop app mistakenly collected, and one researcher's credentials were sent. For engineering leaders, that puts client-side data collection squarely in scope: what leaves the machine, what gets retained, and which secrets sit within a coding tool's reach.
+
+[MOOD: UPBEAT] I'm off to audit some dependencies and print some Lean axioms, so keep your tokens scoped and your builds green.
